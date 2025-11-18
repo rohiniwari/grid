@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Schedule</title>
+
+<style>
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: #fdfaff;
+  padding: 20px;
+  margin: 0;
+}
+
+/* HEADER */
+.header {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 700;
+  color: #34495e;
+  margin-bottom: 10px;
+}
+
+.subtext {
+  text-align: center;
+  color: #7f8c8d;
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+
+/* MAIN BOX */
+.schedule-box {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 24px;
+  max-width: 1000px;
+  margin: auto;
+  box-shadow: 0px 5px 18px rgba(0,0,0,0.12);
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* GRID LAYOUT */
+.grid {
+  display: grid;
+  grid-template-columns: 120px repeat(5, 1fr);
+  gap: 14px;
+}
+
+/* TIME COLUMN */
+.time {
+  background: #cdecff;
+  padding: 15px 10px;
+  border-radius: 14px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* DAYS */
+.day {
+  background: #ffe4fa;
+  padding: 15px;
+  border-radius: 14px;
+  font-size: 18px;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* CELLS */
+.cell {
+  background: #fff6d5;
+  height: 40px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.25s;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* HOVER ANIMATION */
+.cell:hover {
+  transform: scale(1.07);
+  background: #ffe9b0;
+  box-shadow: 0px 4px 12px rgba(255,180,0,0.4);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 800px) {
+  .grid {
+    grid-template-columns: 90px repeat(5, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .day {
+    background: #ffccee;
+  }
+  .time {
+    background: #c9e8ff;
+  }
+  .cell {
+    height: 36px;
+  }
+}
+
+/* Animation */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0px); }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="header">Weekly Schedule ✨</div>
+<div class="subtext">Your colorful timetable for the week</div>
+
+<div class="schedule-box">
+
+<div class="grid">
+
+<div class="day"></div>
+<div class="day">Monday</div>
+<div class="day">Tuesday</div>
+<div class="day">Wednesday</div>
+<div class="day">Thursday</div>
+<div class="day">Friday</div>
+
+<div class="time">08:00</div>
+<div class="cell">Math</div>
+<div class="cell">English</div>
+<div class="cell">Science</div>
+<div class="cell">History</div>
+<div class="cell">Coding</div>
+
+<div class="time">09:00</div>
+<div class="cell">English</div>
+<div class="cell">Math</div>
+<div class="cell">Art</div>
+<div class="cell">Coding</div>
+<div class="cell">Science</div>
+
+<div class="time">10:00</div>
+<div class="cell">Science</div>
+<div class="cell">Games</div>
+<div class="cell">Math</div>
+<div class="cell">English</div>
+<div class="cell">Drawing</div>
+
+<div class="time">11:00</div>
+<div class="cell">Coding</div>
+<div class="cell">Science</div>
+<div class="cell">Robotics</div>
+<div class="cell">Games</div>
+<div class="cell">Math</div>
+
+<div class="time">12:00</div>
+<div class="cell">Break</div>
+<div class="cell">Break</div>
+<div class="cell">Break</div>
+<div class="cell">Break</div>
+<div class="cell">Break</div>
+
+<div class="time">13:00</div>
+<div class="cell">Robotics</div>
+<div class="cell">Coding</div>
+<div class="cell">Science</div>
+<div class="cell">Art</div>
+<div class="cell">Games</div>
+
+<div class="time">14:00</div>
+<div class="cell">Math</div>
+<div class="cell">Yoga</div>
+<div class="cell">English</div>
+<div class="cell">Drawing</div>
+<div class="cell">Science</div>
+
+<div class="time">15:00</div>
+<div class="cell">Science</div>
+<div class="cell">Games</div>
+<div class="cell">Math</div>
+<div class="cell">Coding</div>
+<div class="cell">Art</div>
+
+<div class="time">16:00</div>
+<div class="cell">Yoga</div>
+<div class="cell">Art</div>
+<div class="cell">Games</div>
+<div class="cell">Coding</div>
+<div class="cell">Music</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
